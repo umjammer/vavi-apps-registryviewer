@@ -580,7 +580,7 @@ logger.log(Level.TRACE, offsetOfNext != -1);
     }
 
     /**
-     * Tests this clas.
+     * Tests this class.
      *
      * @param args registry file
      */
