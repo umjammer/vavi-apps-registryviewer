@@ -5,6 +5,8 @@
 
 # vavi-apps-registryviewer
 
+<img alt="logo" src="src/test/resources/duke_regedit.png" width="160" />
+
 🐣 Incubation for tree and application bindings.
 
 ## Install
@@ -28,3 +30,7 @@
 
  * apply [vav-apps-treeview](https://github.com/umjammer/vavi-apps-treeview)
  * ~~don't use serdes ... by profiling, groovy is slow, cache is working well~~
+
+---
+
+<sub>image designed by @umjammer, drawn by nano banana</sub>
